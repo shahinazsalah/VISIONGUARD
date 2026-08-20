@@ -23,6 +23,13 @@ VISIONGUARD explores how multiple, purpose-built Computer Vision and Deep Learni
 ### How Multiple AI Models Cooperate
 Rather than relying on a single model, VISIONGUARD layers several specialized components — pose tracking, weapon detection, and multiple temporal behavior models (LSTM, Temporal Transformer, Spatio-Temporal Fusion) — so that behavior classification and weapon-to-person association can be cross-checked instead of relying on one signal alone.
 
+
+## 🎬 System Demo
+
+<video width="100%" controls>
+  <source src="VISIONGUARD/جارٍ تسجيل الشاشة 2026-08-20 161321.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
 ---
 
 ## 🧠 System Architecture
