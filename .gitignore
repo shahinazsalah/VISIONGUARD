@@ -1,0 +1,77 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.env
+.venv/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Generated Outputs
+# =========================
+data/outputs/*
+!data/outputs/.gitkeep
+
+data/inputs/*
+!data/inputs/.gitkeep
+
+events/event_history/*
+!events/event_history/.gitkeep
+
+# =========================
+# Large datasets
+# =========================
+data/datasets/
+Weapon-yolo8-1/train/images/
+Weapon-yolo8-1/valid/images/
+Weapon-yolo8-1/test/images/
+
+# =========================
+# Dataset caches
+# =========================
+*.cache
+
+# =========================
+# Model checkpoints / weights
+# =========================
+*.pt
+*.pth
+
+# =========================
+# YOLO training artifacts
+# =========================
+runs/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.temp
+project_structure.txt

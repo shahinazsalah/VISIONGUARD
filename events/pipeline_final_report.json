@@ -1,0 +1,21 @@
+[
+    {
+        "event_id": "EVT-1787172683-7",
+        "start_time": "2026-08-19 23:51:23",
+        "last_seen": "2026-08-19 23:51:23",
+        "duration": 0.0,
+        "_start_timestamp": 1787172683.8951802,
+        "person_id": 7,
+        "behavior": "Fighting",
+        "weapon_detected": true,
+        "confidence": 96.4,
+        "severity": "CRITICAL",
+        "bounding_box": [
+            120,
+            80,
+            280,
+            380
+        ],
+        "segmentation_active": true
+    }
+]
