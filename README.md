@@ -27,7 +27,7 @@ Rather than relying on a single model, VISIONGUARD layers several specialized co
 ## 🎬 System Demo
 
 <video width="100%" controls>
-  <source src="VISIONGUARD/جارٍ تسجيل الشاشة 2026-08-20 161321.mp4" type="video/mp4">
+  <source src="demo.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 ---
