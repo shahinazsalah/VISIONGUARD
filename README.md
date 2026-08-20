@@ -394,10 +394,8 @@ No finalized, independently-verified accuracy/precision/recall figures are inclu
 
 ## 👨‍💻 Project Team
 
-*(Add project team member names here.)*
-
+* **Malak Sherif** - [LinkedIn Profile](https://www.linkedin.com/in/malak-sherif-b03138357)
+* **Shahinaz Salah** - [LinkedIn Profile](https://www.linkedin.com/in/shahinaz-salah-67409a2a4)
 ---
 
-## 📜 License
 
-License: To be determined.
